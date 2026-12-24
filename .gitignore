@@ -1,0 +1,5 @@
+node_modules/
+.wrangler/
+.dev.vars*
+*로스터*.json
+roster*.json
